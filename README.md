@@ -3,6 +3,9 @@ KARMA is a knowledge-augmented framework for robust molecular spectral represent
 
 ---
 
+<img width="793" height="749" alt="image" src="https://github.com/user-attachments/assets/4df51553-a79f-4db0-87f0-cb71485bf992" />
+
+
 ## Project Overview
 
 Reliable molecular spectral representation learning remains challenging due to weak discriminative signatures, heterogeneous acquisition conditions, and complex structural dependencies across spectral scales.
